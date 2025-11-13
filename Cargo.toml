@@ -1,0 +1,9 @@
+[package]
+name = "theremin-max"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+clap = { version = "4.5.51", features = ["derive"] }
+hound = "3.5.1"
